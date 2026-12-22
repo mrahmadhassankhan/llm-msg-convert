@@ -1,0 +1,18 @@
+{
+  "name": "llm-msg-convert",
+  "version": "1.0.0",
+  "description": "Convert chat messages, tool calls and tool results between OpenAI, Anthropic and Gemini formats. Switch providers without rewriting your history.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/t.test.js" },
+  "keywords": ["llm","openai","anthropic","gemini","claude","messages","tool-calls","convert","adapter","ai"],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/llm-msg-convert.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/llm-msg-convert#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/llm-msg-convert/issues" },
+  "engines": { "node": ">=18" }
+}
